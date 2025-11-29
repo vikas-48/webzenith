@@ -1,0 +1,69 @@
+name: webzenith_social
+description: A mini social media app for the Webzenith technical assignment.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core
+  flutter_localizations:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.10.3
+
+  # Riverpod (state management)
+  flutter_riverpod: ^2.3.6
+  riverpod_annotation: ^2.0.0
+
+  # Routing
+  go_router: ^15.1.2
+
+  # JSON / codegen helpers (supadart and generated models will rely on json)
+  json_annotation: ^4.8.0
+
+  # Helpers commonly used in mobile apps
+  cached_network_image: ^3.2.3
+  image_picker: ^1.1.2
+  uuid: ^4.1.0
+ 
+  
+
+dev_dependencies:
+  flutter_native_splash: ^2.4.0
+  flutter_test:
+    sdk: flutter
+
+  # Code generation
+  build_runner: ^2.4.9
+  json_serializable: ^6.6.0
+  riverpod_generator: ^2.0.0
+  flutter_gen_runner: ^5.10.0
+
+  # supadart is used for generating typed models from Supabase schema
+  supadart: ^1.9.0
+
+flutter:
+  uses-material-design: true
+
+assets:
+  - lib/core/util
+  - assets/images/splash.png
+  
+flutter_native_splash:
+  color: "#000000" # black background
+  image: assets/images/splash.png
+
+  android: true
+  ios: true
+
+  android_gravity: center
+  ios_content_mode: center
+
+  fullscreen: true
